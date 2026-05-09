@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/logo.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta 
+      name="description" 
+      content="SynLPR 管理后台——基于 YOLOv11 与 LPRNet 双模型协同的高精度车牌识别系统，采用 Vue3 + Element Plus 构建。支持实时数据监控、多端适配、会员管理和安全审计，为智能交通与安防提供高效、可靠的后台管理体验。"
+    />
+    <meta
+      name="keywords"
+      content="SynLPR, 车牌识别, YOLOv11, LPRNet, Vue3, 管理后台, Element Plus, 实时监控, 数据分析, 智能交通, 安防, 会员管理"
+    />
+    <title>%VITE_APP_TITLE% - 管理后台</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="loading-container">
+        <div class="system-branding">
+          <img src="/logo.ico" alt="SynLPR" class="system-logo" />
+          <p class="system-title">SynLPR 智能车牌识别 · 后台管理</p>
+          <p class="system-desc">YOLOv11 与 LPRNet 双模型协同，全方位赋能智能交通与安防</p>
+        </div>
+        <div class="loading-spinner">
+          <div class="loading-bar"></div>
+          <div class="loading-bar"></div>
+          <div class="loading-bar"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script type="module" src="/src/main.ts"></script>
+
+  <style>
+    html,
+    body,
+    #app {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+      background: #f6f8fa;
+    }
+
+    .loading-container {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .system-branding {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+      color: #223150;
+      user-select: none;
+    }
+    .system-logo {
+      width: 44px;
+      height: 44px;
+      margin-bottom: 2px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px #0001;
+    }
+    .system-title {
+      font-size: 1.32rem;
+      font-weight: bold;
+      letter-spacing: 0.03em;
+      margin: 0;
+      color: #196afe;
+      text-shadow: 0 1px 4px #aac7ff33;
+    }
+    .system-desc {
+      font-size: 0.97rem;
+      color: #44506b;
+      opacity: 0.88;
+      margin: 0;
+    }
+
+    .loading-spinner {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      justify-content: center;
+      height: 40px;
+      margin-top: 6px;
+    }
+
+    .loading-bar {
+      width: 4px;
+      height: 24px;
+      background-color: #196afe;
+      border-radius: 2px;
+      animation: loading-animation 1.2s ease-in-out infinite;
+    }
+
+    .loading-bar:nth-child(1) {
+      animation-delay: 0s;
+    }
+
+    .loading-bar:nth-child(2) {
+      animation-delay: 0.2s;
+    }
+
+    .loading-bar:nth-child(3) {
+      animation-delay: 0.4s;
+    }
+
+    @keyframes loading-animation {
+      0% {
+        opacity: 0.3;
+        transform: scaleY(0.5);
+      }
+      50% {
+        opacity: 1;
+        transform: scaleY(1.2);
+      }
+      100% {
+        opacity: 0.3;
+        transform: scaleY(0.5);
+      }
+    }
+  </style>
+</html>
